@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asha Portofolio — 3D Artist</title>
+<meta name="description" content="Asha builds stylized 3D environments, buildings and props for Roblox.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Asha — home">
+    <span class="slot slot-logo" data-slot="flower-logo" data-label="flower-logo" aria-hidden="true"></span>
+    <span class="brand-word">ASHA</span>
+  </a>
+  <nav class="main-nav" aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#gallery" data-nav="gallery">Gallery</a>
+    <a href="#about" data-nav="about">About Me</a>
+    <a href="#terms" data-nav="terms">Terms</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HOME ============ -->
+  <section id="home" class="hero" aria-label="Home">
+    <div class="hero-mascot slot slot-hero" data-slot="hero-girl-cat" data-label="hero-girl-cat.webp" role="img" aria-label="Illustration placeholder: girl holding a cat"></div>
+    <h1 class="site-title"><span class="t-a">Asha</span> <span class="t-b">Portofolio</span></h1>
+    <p class="hero-sub">3D Artist · Environments, Buildings &amp; Props</p>
+    <a class="btn btn-sage hero-btn" href="#gallery">View Gallery <span aria-hidden="true">↓</span></a>
+    <div class="slot slot-flowers slot-flowers-l" data-slot="flowers-left" data-label="flowers-left.webp" aria-hidden="true"></div>
+    <div class="slot slot-flowers slot-flowers-r" data-slot="flowers-right" data-label="flowers-right.webp" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="gallery" aria-label="Gallery">
+    <div class="gallery-head">
+      <div class="slot slot-meadow" data-slot="meadow-banner" data-label="meadow-banner.webp" aria-hidden="true"></div>
+      <h2 class="section-title">Gallery</h2>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Gallery filters">
+      <button type="button" class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button type="button" class="filter" data-filter="environments" role="tab" aria-selected="false">Environments</button>
+      <button type="button" class="filter" data-filter="buildings" role="tab" aria-selected="false">Buildings</button>
+      <button type="button" class="filter" data-filter="props" role="tab" aria-selected="false">Props</button>
+      <button type="button" class="filter" data-filter="characters" role="tab" aria-selected="false">Characters</button>
+    </div>
+
+    <div id="galleryGrid" class="masonry" aria-live="polite"></div>
+    <p id="galleryEmpty" class="gallery-empty" hidden>No artwork in this category yet — drop images into the matching folder (see ASSET_GUIDE.md).</p>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about" aria-label="About me">
+    <div class="side-ill side-left slot" data-slot="about-girl-left" data-label="about-girl-left.webp" role="img" aria-label="Illustration placeholder: girl peeking from the left"></div>
+    <div class="side-ill side-right slot" data-slot="about-cat-right" data-label="about-cat-right.webp" role="img" aria-label="Illustration placeholder: cat peeking from the right"></div>
+    <div class="about-inner">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text" id="aboutText"></p>
+      <ul class="tools" id="toolList" aria-label="Tools"></ul>
+    </div>
+  </section>
+
+  <!-- ============ TERMS ============ -->
+  <section id="terms" class="terms" aria-label="Terms of service">
+    <h2 class="section-title">Terms of Service</h2>
+    <div class="accordion" id="accordion"></div>
+    <noscript><p class="about-text">Enable JavaScript to read the terms, or edit them in assets/js/config.js.</p></noscript>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact" aria-label="Contact me">
+    <div class="slot contact-side contact-side-l" data-slot="contact-left" data-label="contact-left.webp" aria-hidden="true"></div>
+    <div class="slot contact-side contact-side-r" data-slot="contact-right" data-label="contact-right.webp" aria-hidden="true"></div>
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-row">
+      <a class="btn btn-blue" id="discordBtn" href="https://discord.com/users/1085446256593207296" target="_blank" rel="noopener noreferrer"><img class="btn-icon" src="./assets/icons/discord.svg" alt="" aria-hidden="true">Discord</a>
+      <a class="btn btn-sage" id="emailBtn" href="mailto:mitsuhaasha@gmail.com"><img class="btn-icon" src="./assets/icons/email.svg" alt="" aria-hidden="true">Email</a>
+    </div>
+    <p class="contact-note" id="discordNote" hidden></p>
+  </section>
+</main>
+
+<footer class="site-footer">© Asha Portofolio</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close viewer">✕</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous artwork">‹</button>
+  <figure class="lb-figure">
+    <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+    <figcaption class="lb-caption"><span id="lbTitle"></span><span id="lbCount"></span></figcaption>
+    <div class="lb-zoom">
+      <button type="button" class="lb-btn lb-small" id="lbZoomOut" aria-label="Zoom out">−</button>
+      <button type="button" class="lb-btn lb-small" id="lbZoomIn" aria-label="Zoom in">+</button>
+      <button type="button" class="lb-btn lb-small" id="lbZoomReset" aria-label="Reset zoom">Reset</button>
+    </div>
+  </figure>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next artwork">›</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="./assets/js/config.js"></script>
+<script src="./assets/js/gallery-data.js"></script>
+<script src="./assets/js/assets-data.js"></script>
+<script src="./assets/js/main.js"></script>
+</body>
+</html>

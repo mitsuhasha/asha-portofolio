@@ -1,0 +1,11 @@
+# Private / source-only folders — not deployed to GitHub Pages
+references/
+assets/unsorted/
+reviews/
+reviews-v01-prefix/
+.playwright-mcp/
+
+# Duplicate original kept locally only
+assets/cat waving.gif
+
+node_modules/

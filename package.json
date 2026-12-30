@@ -1,0 +1,14 @@
+{
+  "name": "asha-portofolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Asha Portofolio — cute handmade personal portfolio (placeholders, auto gallery discovery)",
+  "scripts": {
+    "gallery": "node scripts/build-gallery.mjs",
+    "gallery:watch": "node scripts/build-gallery.mjs --watch",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

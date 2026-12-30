@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional metadata overrides keyed by exact filename, e.g. \"sunset-path.webp\": { \"title\": \"Sunset Path\", \"ratio\": \"16 / 9\" }. Run: npm run gallery",
+  "sunset-path.webp": { "title": "Sunset Path" }
+}

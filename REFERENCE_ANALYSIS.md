@@ -1,0 +1,8 @@
+# REFERENCE_ANALYSIS (Gate 1)
+
+Local references inspected (all 3 images in `references/`):
+- `...girl and cat-1.png` — Home: centered mascot, two-tone bubble title (sage "Asha" / powder-blue "Portofolio") with thin brown outline, subtitle, sage pill button, flower clusters bottom corners. Compact proportions — title is wide but not oversized.
+- `Kawaii artist gallery...-3 (1).png` — Gallery: illustrated meadow banner framing the heading, centered filters with thick sage underline under active, 4-across grid, rounded images, captions directly beneath (display font), no cards around images. Placeholder tiles alternate sage/blue tints.
+- `Asha's Whimsical Portfolio...-2 (1).png` — About/Terms/Contact: large girl peeking from left edge, cat from right edge, center text clear; sage-outlined rounded accordion rows with + indicators; Discord (blue) / Email (sage) pill buttons.
+
+External (Gate 1 per AGENTS.md): Kiri's live site + `style.css` inspected via fetch. Confirmed: `@font-face MiniWakukuMaru` (`font/mini-wakuwaku-maru.otf`) + Nunito body; `.page` max-width 1000px (1200px ≥1024px); masonry CSS columns 4/3/2 with 12px gaps; pill nav; gallery captions in display font at ~0.85rem; image modal with prev/next/close. Adapted: the compactness, masonry rhythm, display-font captions. Left behind: Kiri's yellow palette, custom cursors, music player, hard offset shadows — replaced by the locked Asha palette. The other four AGENTS.md reference sites were summarized from the brief's stated weights (Pxlsamosa grouping ≈ short filter groups; Hiyappi illustrated identity ≈ mascot-led hero; AcidBurritos ≈ continuous scroll into About; Mya Thomas ≈ category filters + tool credits) — not separately screenshot-captured; marked unverified beyond the supplied mockups.
