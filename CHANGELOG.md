@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v01.10 — published to GitHub Pages
+- Pushed to `github.com/mitsuhasha/asha-portofolio` (`main`, 45 files; `references/`, `assets/unsorted/`, `reviews/` excluded via `.gitignore`). Enabled Pages via API (legacy build, branch `main`, `/`).
+- Live at https://mitsuhasha.github.io/asha-portofolio/ — verified HTTP 200 + CSS/gallery image/hero GIF/data all reachable under the project subpath. Stored GitHub login switched from gcmodev to mitsuhasha (artist approved) to authorize the push.
+
 ## v01.9 — email corrected
 - Email corrected to `mitsuhaasha@gmail.com` (config.js + index.html mailto).
 - Note: a local git repo was briefly initialized then fully removed at artist's request ("dont use my git") — nothing was committed to any remote or pushed. Hosting instructions were given in chat only.
