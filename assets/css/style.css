@@ -116,7 +116,7 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
 .site-title .t-b { color: var(--powder-blue); }
 .hero-sub { font-size: clamp(15px, 2.2vw, 20px); font-weight: 700; color: var(--body); margin-top: 4px; }
 .hero-btn { margin-top: 20px; }
-.slot-flowers { position: absolute; bottom: 10px; width: clamp(110px, 18vw, 220px); height: 88px; opacity: .85; }
+.slot-flowers { position: absolute; bottom: 8px; width: clamp(120px, 17vw, 200px); aspect-ratio: 1 / 1; opacity: .95; }
 .slot-flowers-l { left: 10px; }
 .slot-flowers-r { right: 10px; }
 
@@ -249,7 +249,7 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
 
 /* ---------- Small screens ---------- */
 @media (max-width: 640px) {
-  .slot-flowers { height: 62px; width: 104px; opacity: .7; }
+  .slot-flowers { width: 96px; opacity: .9; }
   .hero { padding-bottom: 76px; }
   .site-header { padding: 0 10px; }
   .main-nav { gap: 8px; }

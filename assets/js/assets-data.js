@@ -4,6 +4,8 @@ window.ILLUSTRATIONS = {
   "about-girl-left": "./assets/illustrations/about-girl-left.png",
   "contact-left": "./assets/illustrations/contact-left.png",
   "contact-right": "./assets/illustrations/contact-right.png",
+  "flowers-left": "./assets/illustrations/flowers-left.png",
+  "flowers-right": "./assets/illustrations/flowers-right.png",
   "hero-girl-cat": "./assets/illustrations/hero-girl-cat.gif",
   "meadow-banner": "./assets/illustrations/meadow-banner.png"
 };
