@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## v01.12 — header face logo (myface)
+- `unsorted/myface.png` → `illustrations/flower-logo.png`, filling the last placeholder (header, beside ASHA wordmark). Logo slot enlarged 34px → 44px desktop / 32px mobile so the face reads at header size. All 9 illustration slots now filled.
+
 ## v01.11 — hero corner doodles (props 5 & 6)
 - `unsorted/props5.png` (flowers) → `illustrations/flowers-left.png`; `unsorted/props6.png` (house) → `illustrations/flowers-right.png`. Hero corner slots changed from wide 220×88 boxes to square `clamp(120px,17vw,200px)` (96px mobile) so the square doodles display at proper size. All 8 illustration slots now filled (only `flower-logo` remains a placeholder).
 - Verified in browser (desktop + mobile hero screenshots `reviews/desktop/1440x900-hero-props56.png`, `reviews/mobile/390x844-hero-props56.png`; 0 console errors).

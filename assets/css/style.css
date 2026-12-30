@@ -72,7 +72,7 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
   padding: 0 clamp(14px, 3vw, 36px); gap: 12px;
 }
 .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--heading); min-height: 44px; }
-.slot-logo { width: 34px; height: 34px; border-radius: 10px; font-size: 8px; padding: 2px; flex: none; }
+.slot-logo { width: 44px; height: 44px; border-radius: 10px; font-size: 8px; padding: 2px; flex: none; }
 .brand-word { font-family: var(--font-display); font-weight: 400; font-size: 24px; letter-spacing: .5px; }
 .main-nav { display: flex; gap: clamp(10px, 2.4vw, 30px); }
 .main-nav a {
@@ -256,7 +256,7 @@ section { scroll-margin-top: calc(var(--header-h) + 8px); }
   .main-nav a { font-size: 11.5px; padding: 6px 1px; }
   .brand { gap: 5px; }
   .brand-word { font-size: 17px; }
-  .slot-logo { width: 26px; height: 26px; }
+  .slot-logo { width: 32px; height: 32px; }
   .art-ph { padding: 8px; font-size: 11px; }
   .side-ill { width: 104px; height: 150px; opacity: .9; }
   .side-left { left: -30px; } .side-right { right: -30px; }
