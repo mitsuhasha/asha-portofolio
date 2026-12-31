@@ -37,11 +37,12 @@ window.GALLERY_ITEMS = [
   },
   {
     "n": "05",
-    "title": "Placeholder",
-    "slug": "placeholder-05",
+    "title": "Police Parade Ground",
+    "slug": "police-parade-ground",
     "category": "environments",
-    "ratio": "16 / 11",
-    "src": null
+    "ratio": null,
+    "src": "./assets/gallery/environments/police-parade-ground.jpg",
+    "filename": "police-parade-ground.jpg"
   },
   {
     "n": "06",
@@ -62,10 +63,11 @@ window.GALLERY_ITEMS = [
   },
   {
     "n": "08",
-    "title": "Placeholder",
-    "slug": "placeholder-08",
+    "title": "Police Patrol Car",
+    "slug": "police-patrol-car",
     "category": "props",
-    "ratio": "16 / 11",
-    "src": null
+    "ratio": null,
+    "src": "./assets/gallery/props/police-patrol-car.png",
+    "filename": "police-patrol-car.png"
   }
 ];

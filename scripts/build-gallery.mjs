@@ -20,10 +20,10 @@ const SEEDS = [
   { n:'02', title:'Japanese Shop Building', slug:'japanese-shop-building', category:'buildings',    ratio:'4 / 5'  },
   { n:'03', title:'Colossal Titan',         slug:'colossal-titan',         category:'characters',   ratio:'1 / 1'  },
   { n:'04', title:'Placeholder',            slug:'placeholder-04',         category:'props',        ratio:'4 / 3'  },
-  { n:'05', title:'Placeholder',            slug:'placeholder-05',         category:'environments', ratio:'16 / 11'},
+  { n:'05', title:'Police Parade Ground',   slug:'police-parade-ground',   category:'environments', ratio:'16 / 11'},
   { n:'06', title:'Placeholder',            slug:'placeholder-06',         category:'buildings',    ratio:'16 / 10'},
   { n:'07', title:'Armored Titan',          slug:'armored-titan',          category:'characters',   ratio:'4 / 3'  },
-  { n:'08', title:'Placeholder',            slug:'placeholder-08',         category:'props',        ratio:'16 / 11'},
+  { n:'08', title:'Police Patrol Car',      slug:'police-patrol-car',      category:'props',        ratio:'16 / 11'},
 ];
 
 const slugify = s => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');

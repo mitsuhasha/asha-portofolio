@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v01.13 — police commission diorama + patrol car added
+- `Screenshot 2026-12-31 200526` (commissioned police parade-ground diorama for a friend) → `gallery/environments/police-parade-ground.jpg` "Police Parade Ground" (slot 05; resized/JPG for web, 2.17MB → 191KB). `Screenshot 2026-12-31 200916` (POLISI patrol car) → `gallery/props/police-patrol-car.png` "Police Patrol Car" (slot 08, slight bottom crop). Gallery now 6 real + 2 placeholders (04 Props, 06 Buildings).
+- Verified via headless Edge DOM dump + HTTP 200s (screenshot capture was mid-anchor-scroll, not usable). Pushed to GitHub Pages.
+
 ## v01.12 — header face logo (myface)
 - `unsorted/myface.png` → `illustrations/flower-logo.png`, filling the last placeholder (header, beside ASHA wordmark). Logo slot enlarged 34px → 44px desktop / 32px mobile so the face reads at header size. All 9 illustration slots now filled.
 
